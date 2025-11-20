@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Link in Bio — Modern Template</title>
+  <style>
+    :root{
+      --bg1: #0f172a; /* dark navy */
+      --bg2: #071233; /* deeper */
+      --card-bg: rgba(255,255,255,0.04);
+      --accent: linear-gradient(90deg,#7c3aed,#06b6d4);
+      --muted: rgba(255,255,255,0.7);
+      --glass: rgba(255,255,255,0.03);
+      --radius: 16px;
+      --gap: 12px;
+      --max-width: 480px;
+      --font-sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+
+    /* Page reset */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:var(--font-sans);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(124,58,237,0.12), transparent 10%), radial-gradient(900px 500px at 90% 90%, rgba(6,182,212,0.07), transparent 10%), linear-gradient(180deg,var(--bg1),var(--bg2));
+      color:#fff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+
+    /* Card */
+    .card{
+      width:100%;
+      max-width:var(--max-width);
+      background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow: 0 6px 30px rgba(2,6,23,0.6);
+      backdrop-filter: blur(6px) saturate(120%);
+      border:1px solid rgba(255,255,255,0.04);
+    }
+
+    .header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      margin-bottom:18px;
+    }
+
+    .avatar{
+      width:72px;
+      height:72px;
+      border-radius:14px;
+      overflow:hidden;
+      flex:0 0 72px;
+      background:linear-gradient(135deg,#0ea5a4,#7c3aed);
+      display:grid;
+      place-items:center;
+      font-weight:700;
+      font-size:24px;
+      color:white;
+      border:1px solid rgba(255,255,255,0.06);
+    }
+
+    .meta h1{
+      margin:0;
+      font-size:18px;
+      letter-spacing:0.2px;
+    }
+    .meta p{
+      margin:4px 0 0 0;
+      font-size:13px;
+      color:var(--muted);
+      line-height:1.2;
+    }
+
+    .links{
+      display:flex;
+      flex-direction:column;
+      gap:var(--gap);
+      margin-top:6px;
+    }
+
+    /* Link buttons */
+    .link-btn{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      padding:12px 16px;
+      border-radius:12px;
+      text-decoration:none;
+      color:inherit;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.03);
+      transition:transform .12s ease, box-shadow .12s ease, background .12s ease;
+      font-weight:600;
+    }
+
+    .link-btn svg{width:20px;height:20px;opacity:0.95}
+
+    .link-btn:hover{
+      transform:translateY(-4px);
+      box-shadow:0 8px 30px rgba(2,6,23,0.6);
+      background:linear-gradient(180deg, rgba(255,255,255,0.028), rgba(255,255,255,0.018));
+    }
+
+    .link-primary{
+      background:var(--accent);
+      color:#fff;
+      box-shadow: 0 8px 30px rgba(124,58,237,0.12);
+      border:0;
+    }
+
+    .small{
+      font-size:13px;
+      opacity:0.9;
+      font-weight:500;
+    }
+
+    .socials{
+      display:flex;
+      gap:10px;
+      margin-top:14px;
+      align-items:center;
+    }
+
+    .social{
+      width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:var(--glass);border:1px solid rgba(255,255,255,0.03);text-decoration:none;color:inherit;
+    }
+
+    .footer{margin-top:14px;font-size:12px;color:var(--muted);text-align:center}
+
+    /* Responsive */
+    @media (max-width:420px){
+      .avatar{width:64px;height:64px}
+      .card{padding:20px}
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <header class="header">
+      <div class="avatar">AF</div>
+      <div class="meta">
+        <h1>Aiassit FullStackDev</h1>
+        <p class="small">Designer · Frontend Engineer — building accessible interfaces</p>
+      </div>
+    </header>
+
+    <section class="links" aria-label="links">
+      <!-- Primary link (highlighted) -->
+      <a class="link-btn link-primary" href="#" target="_blank" rel="noopener noreferrer">
+        <!-- icon: external link -->
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M14 3h7v7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 14L21 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 21H3V3h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.0"/></svg>
+        <span>Book a 1:1 / Portfolio</span>
+      </a>
+
+      <!-- Secondary links -->
+      
+
+      <a class="link-btn" href="#" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 15V3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Download resume</span>
+      </a>
+
+      <a class="link-btn" href="#" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Contact / Email</span>
+      </a>
+
+    </section>
+
+    <div class="socials" aria-label="social links">
+      <a class="social" href="#" title="Twitter" aria-label="Twitter">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M23 3s-1 .5-1.9 1.1c-1.6 1.2-3.5 2-5.4 2.4C13.8 6.8 11.1 6 9.3 8c-1.4 1.5-.7 3.5-.7 3.5S5 11 3.7 9.7C2.3 8.3 3 6 3 6s-1.2 0-1.9-.6c-.8-.7-.1-1.4-.1-1.4 1 1.4 2.7 1.6 2.7 1.6S6 2.5 8.6 3.1C11.2 3.7 13 4 14.8 3c1.9-1 3.7-1.9 7-1.6z" stroke="currentColor" stroke-width="0.4"/></svg>
+      </a>
+      <a class="social" href="#" title="Github" aria-label="Github">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a10 10 0 0 0-3.16 19.48c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.16-3.37-1.16-.45-1.16-1.1-1.48-1.1-1.48-.9-.62.07-.61.07-.61 1 .07 1.53 1.04 1.53 1.04.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.26.1-2.62 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.8c.85.004 1.7.115 2.5.34 1.9-1.29 2.75-1.02 2.75-1.02.55 1.36.2 2.37.1 2.62.64.7 1.03 1.6 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z" stroke="currentColor" stroke-width="0.2"/></svg>
+      </a>
+      <a class="social" href="#" title="LinkedIn" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 8a6 6 0 0 1 6 6v6h-4v-6a2 2 0 0 0-4 0v6h-4v-12h4v2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="8" width="4" height="12" rx="1" stroke="currentColor" stroke-width="1.2"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.2"/></svg>
+      </a>
+    </div>
+
+    <div class="footer">Made with ♥ — customize colors, icons and links in the HTML file</div>
+  </main>
+</body>
+</html>
